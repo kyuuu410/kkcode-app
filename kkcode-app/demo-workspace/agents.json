@@ -1,0 +1,13 @@
+{
+  "ecosystem": "kkcode",
+  "modelTransport": "cli-subprocess",
+  "apiKeys": false,
+  "roleAgents": [
+    { "id": "web-frontend", "model": "claude" },
+    { "id": "reviewer", "model": "codex" },
+    { "id": "planner", "model": "claude" },
+    { "id": "data-analyst", "model": "gemini" },
+    { "id": "doc-writer", "model": "claude" }
+  ],
+  "surfaces": ["editor", "markdown-preview", "mini-browser", "terminal", "output"]
+}

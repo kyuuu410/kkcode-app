@@ -1,0 +1,175 @@
+.kkcode-project-panel {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	min-height: 0;
+	height: 100%;
+	color: var(--vscode-sideBar-foreground);
+	background: var(--vscode-sideBar-background);
+}
+
+.kkcode-project-panel__header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	padding: 8px 10px;
+	border-bottom: 1px solid var(--vscode-sideBarSectionHeader-border);
+}
+
+.kkcode-project-panel__title {
+	color: var(--vscode-foreground);
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.kkcode-project-panel__actions {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.kkcode-project-panel__button {
+	height: 24px;
+	padding: 0 8px;
+	border: 1px solid var(--vscode-button-border, transparent);
+	border-radius: 4px;
+	color: var(--vscode-button-foreground);
+	background: var(--vscode-button-background);
+	font-family: var(--vscode-font-family);
+	font-size: 12px;
+	cursor: pointer;
+}
+
+.kkcode-project-panel__list {
+	flex: 1 1 auto;
+	min-height: 0;
+	overflow: auto;
+	padding: 7px;
+}
+
+.kkcode-project-panel__item {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+	align-items: center;
+	gap: 8px;
+	min-height: 48px;
+	margin-bottom: 3px;
+	padding: 7px 8px;
+	border-radius: 5px;
+	color: var(--vscode-sideBar-foreground);
+	cursor: pointer;
+}
+
+.kkcode-project-panel__item:hover {
+	background: var(--vscode-list-hoverBackground);
+}
+
+.kkcode-project-panel__item.is-active {
+	background: var(--vscode-list-activeSelectionBackground);
+	color: var(--vscode-list-activeSelectionForeground);
+}
+
+.kkcode-project-panel__item-main {
+	display: grid;
+	grid-template-columns: 18px minmax(0, 1fr);
+	align-items: center;
+	gap: 7px;
+	min-width: 0;
+}
+
+.kkcode-project-panel__item-icon {
+	color: var(--vscode-descriptionForeground);
+}
+
+.kkcode-project-panel__labels {
+	min-width: 0;
+}
+
+.kkcode-project-panel__name {
+	overflow: hidden;
+	color: var(--vscode-foreground);
+	font-size: 12px;
+	font-weight: 600;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.kkcode-project-panel__path {
+	overflow: hidden;
+	margin-top: 3px;
+	color: var(--vscode-descriptionForeground);
+	font-size: 11px;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.kkcode-project-panel__meta {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+}
+
+.kkcode-project-panel__status {
+	padding: 1px 6px;
+	border-radius: 999px;
+	color: var(--vscode-descriptionForeground);
+	background: var(--vscode-badge-background);
+	font-size: 11px;
+	white-space: nowrap;
+}
+
+.kkcode-project-panel__status--active,
+.kkcode-project-panel__status--running {
+	color: var(--vscode-badge-foreground);
+	background: var(--vscode-activityBarBadge-background);
+}
+
+.kkcode-project-panel__status--done {
+	color: var(--vscode-testing-iconPassed);
+	background: transparent;
+}
+
+.kkcode-project-panel__pin {
+	width: 22px;
+	height: 22px;
+	display: grid;
+	place-items: center;
+	border-radius: 4px;
+	color: var(--vscode-descriptionForeground);
+	background: transparent;
+	cursor: pointer;
+}
+
+.kkcode-project-panel__pin:hover {
+	background: var(--vscode-toolbar-hoverBackground);
+	color: var(--vscode-foreground);
+}
+
+.kkcode-project-panel__empty {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	min-height: 160px;
+	padding: 24px 18px;
+	text-align: center;
+	color: var(--vscode-descriptionForeground);
+}
+
+.kkcode-project-panel__empty-icon .codicon {
+	font-size: 22px;
+}
+
+.kkcode-project-panel__empty-title {
+	margin-top: 8px;
+	color: var(--vscode-foreground);
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.kkcode-project-panel__empty-description {
+	margin-top: 5px;
+	font-size: 12px;
+	line-height: 1.45;
+}

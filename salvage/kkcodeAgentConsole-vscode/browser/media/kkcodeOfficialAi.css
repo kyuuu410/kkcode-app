@@ -1,0 +1,158 @@
+.kkcode-official-ai {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	min-height: 0;
+	height: 100%;
+	color: var(--vscode-sideBar-foreground);
+	background: var(--vscode-sideBar-background);
+}
+
+.kkcode-official-ai__header {
+	padding: 10px;
+	border-bottom: 1px solid var(--vscode-sideBarSectionHeader-border);
+}
+
+.kkcode-official-ai__title-group {
+	display: grid;
+	grid-template-columns: 22px minmax(0, 1fr);
+	gap: 8px;
+	align-items: start;
+}
+
+.kkcode-official-ai__header-icon {
+	color: var(--vscode-charts-blue);
+}
+
+.kkcode-official-ai__title {
+	color: var(--vscode-foreground);
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.kkcode-official-ai__description {
+	margin-top: 4px;
+	color: var(--vscode-descriptionForeground);
+	font-size: 12px;
+	line-height: 1.45;
+}
+
+.kkcode-official-ai__body {
+	flex: 1 1 auto;
+	min-height: 0;
+	overflow: auto;
+	padding: 9px;
+}
+
+.kkcode-official-ai__loading {
+	color: var(--vscode-descriptionForeground);
+	font-size: 12px;
+}
+
+.kkcode-official-ai__providers {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.kkcode-official-ai__provider {
+	display: flex;
+	flex-direction: column;
+	gap: 9px;
+	padding: 10px;
+	border: 1px solid var(--vscode-input-border);
+	border-radius: 5px;
+	background: var(--vscode-editor-background);
+}
+
+.kkcode-official-ai__provider.is-active {
+	border-color: var(--vscode-focusBorder);
+}
+
+.kkcode-official-ai__provider.is-error {
+	border-color: var(--vscode-inputValidation-errorBorder);
+}
+
+.kkcode-official-ai__provider-title-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+}
+
+.kkcode-official-ai__provider-name {
+	color: var(--vscode-foreground);
+	font-size: 13px;
+	font-weight: 650;
+}
+
+.kkcode-official-ai__status {
+	flex: 0 0 auto;
+	padding: 1px 6px;
+	border-radius: 999px;
+	color: var(--vscode-descriptionForeground);
+	background: var(--vscode-badge-background);
+	font-size: 11px;
+}
+
+.kkcode-official-ai__status--installed {
+	color: var(--vscode-testing-iconPassed);
+	background: transparent;
+}
+
+.kkcode-official-ai__status--missing {
+	color: var(--vscode-descriptionForeground);
+	background: var(--vscode-badge-background);
+}
+
+.kkcode-official-ai__status--installing,
+.kkcode-official-ai__status--opening {
+	color: var(--vscode-activityBarBadge-foreground);
+	background: var(--vscode-activityBarBadge-background);
+}
+
+.kkcode-official-ai__status--error {
+	color: var(--vscode-inputValidation-errorForeground);
+	background: var(--vscode-inputValidation-errorBackground);
+}
+
+.kkcode-official-ai__extension-id {
+	margin-top: 4px;
+	color: var(--vscode-descriptionForeground);
+	font-family: var(--vscode-editor-font-family);
+	font-size: 11px;
+}
+
+.kkcode-official-ai__provider-description {
+	margin-top: 8px;
+	color: var(--vscode-descriptionForeground);
+	font-size: 12px;
+	line-height: 1.5;
+}
+
+.kkcode-official-ai__actions {
+	display: flex;
+	gap: 6px;
+}
+
+.kkcode-official-ai__button {
+	height: 25px;
+	padding: 0 8px;
+	border: 1px solid var(--vscode-button-border, transparent);
+	border-radius: 4px;
+	color: var(--vscode-button-secondaryForeground);
+	background: var(--vscode-button-secondaryBackground);
+	font-family: var(--vscode-font-family);
+	font-size: 12px;
+	cursor: pointer;
+}
+
+.kkcode-official-ai__button--primary {
+	color: var(--vscode-button-foreground);
+	background: var(--vscode-button-background);
+}
+
+.kkcode-official-ai__button:disabled {
+	opacity: 0.45;
+	cursor: default;
+}

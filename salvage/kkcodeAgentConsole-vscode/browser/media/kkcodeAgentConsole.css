@@ -1,0 +1,290 @@
+.kkcode-agent-console {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	min-height: 0;
+	height: 100%;
+	color: var(--vscode-foreground);
+	background: var(--vscode-sideBar-background);
+}
+
+.kkcode-agent-console__header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	padding: 8px 10px;
+	border-bottom: 1px solid var(--vscode-sideBarSectionHeader-border);
+}
+
+.kkcode-agent-console__title-group {
+	min-width: 0;
+}
+
+.kkcode-agent-console__title {
+	font-size: 13px;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.kkcode-agent-console__workspace {
+	margin-top: 2px;
+	color: var(--vscode-descriptionForeground);
+	font-size: 11px;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.kkcode-agent-console__button,
+.kkcode-agent-console__send {
+	height: 26px;
+	padding: 0 9px;
+	border: 1px solid var(--vscode-button-border, transparent);
+	border-radius: 4px;
+	color: var(--vscode-button-foreground);
+	background: var(--vscode-button-background);
+	font-family: var(--vscode-font-family);
+	font-size: 12px;
+	cursor: pointer;
+	white-space: nowrap;
+}
+
+.kkcode-agent-console__button:disabled,
+.kkcode-agent-console__send:disabled {
+	opacity: 0.45;
+	cursor: default;
+}
+
+.kkcode-agent-console__button--secondary {
+	color: var(--vscode-button-secondaryForeground);
+	background: var(--vscode-button-secondaryBackground);
+}
+
+.kkcode-agent-console__sessions {
+	display: flex;
+	gap: 6px;
+	overflow-x: auto;
+	padding: 8px 10px;
+	border-bottom: 1px solid var(--vscode-sideBarSectionHeader-border);
+}
+
+.kkcode-agent-console__session {
+	flex: 0 0 auto;
+	min-width: 118px;
+	max-width: 180px;
+	padding: 7px 9px;
+	border: 1px solid var(--vscode-input-border);
+	border-radius: 5px;
+	background: var(--vscode-editor-background);
+	cursor: pointer;
+}
+
+.kkcode-agent-console__session.is-active {
+	border-color: var(--vscode-focusBorder);
+	background: var(--vscode-list-activeSelectionBackground);
+	color: var(--vscode-list-activeSelectionForeground);
+}
+
+.kkcode-agent-console__session-empty {
+	color: var(--vscode-descriptionForeground);
+	font-size: 12px;
+}
+
+.kkcode-agent-console__session-label {
+	overflow: hidden;
+	font-size: 12px;
+	font-weight: 600;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.kkcode-agent-console__session-meta {
+	margin-top: 3px;
+	color: var(--vscode-descriptionForeground);
+	font-size: 11px;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.kkcode-agent-console__toolbar {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: 8px 10px;
+	border-bottom: 1px solid var(--vscode-sideBarSectionHeader-border);
+}
+
+.kkcode-agent-console__select {
+	min-width: 0;
+	height: 26px;
+	border: 1px solid var(--vscode-dropdown-border);
+	border-radius: 4px;
+	color: var(--vscode-dropdown-foreground);
+	background: var(--vscode-dropdown-background);
+	font-family: var(--vscode-font-family);
+	font-size: 12px;
+}
+
+.kkcode-agent-console__select:first-child {
+	flex: 1 1 auto;
+}
+
+.kkcode-agent-console__select--model {
+	flex: 0 0 84px;
+}
+
+.kkcode-agent-console__status-line {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: 6px 10px;
+	border-bottom: 1px solid var(--vscode-sideBarSectionHeader-border);
+	color: var(--vscode-descriptionForeground);
+	background: var(--vscode-sideBar-background);
+	font-size: 12px;
+}
+
+.kkcode-agent-console__status-indicator {
+	flex: 0 0 auto;
+	color: var(--vscode-progressBar-background);
+}
+
+.kkcode-agent-console__status-label {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.kkcode-agent-console__conversation {
+	position: relative;
+	flex: 1 1 auto;
+	min-height: 0;
+	overflow: auto;
+	padding: 10px;
+}
+
+.kkcode-agent-console__empty {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	padding: 24px;
+	text-align: center;
+	color: var(--vscode-descriptionForeground);
+}
+
+.kkcode-agent-console__empty .codicon {
+	font-size: 22px;
+	color: var(--vscode-charts-blue);
+}
+
+.kkcode-agent-console__empty-title {
+	color: var(--vscode-foreground);
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.kkcode-agent-console__empty-description {
+	max-width: 280px;
+	font-size: 12px;
+	line-height: 1.5;
+}
+
+.kkcode-agent-console__message {
+	margin-bottom: 10px;
+	padding: 8px 9px;
+	border: 1px solid var(--vscode-input-border);
+	border-radius: 5px;
+	background: var(--vscode-editor-background);
+}
+
+.kkcode-agent-console__message--user {
+	margin-left: 18px;
+	background: var(--vscode-list-hoverBackground);
+}
+
+.kkcode-agent-console__message--assistant {
+	margin-right: 18px;
+}
+
+.kkcode-agent-console__message--system,
+.kkcode-agent-console__message--event {
+	border-style: dashed;
+	color: var(--vscode-descriptionForeground);
+}
+
+.kkcode-agent-console__message-meta {
+	margin-bottom: 5px;
+	color: var(--vscode-descriptionForeground);
+	font-size: 11px;
+}
+
+.kkcode-agent-console__message-content {
+	font-size: 13px;
+	line-height: 1.5;
+	white-space: pre-wrap;
+}
+
+.kkcode-agent-console__events {
+	margin-top: 8px;
+	padding-top: 7px;
+	border-top: 1px solid var(--vscode-sideBarSectionHeader-border);
+}
+
+.kkcode-agent-console__event {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	margin-top: 4px;
+	color: var(--vscode-descriptionForeground);
+	font-size: 12px;
+}
+
+.kkcode-agent-console__event-icon {
+	flex: 0 0 auto;
+}
+
+.kkcode-agent-console__composer {
+	padding: 9px 10px 10px;
+	border-top: 1px solid var(--vscode-sideBarSectionHeader-border);
+	background: var(--vscode-sideBar-background);
+}
+
+.kkcode-agent-console__input {
+	box-sizing: border-box;
+	width: 100%;
+	resize: vertical;
+	min-height: 62px;
+	max-height: 180px;
+	padding: 8px 9px;
+	border: 1px solid var(--vscode-input-border);
+	border-radius: 5px;
+	color: var(--vscode-input-foreground);
+	background: var(--vscode-input-background);
+	font-family: var(--vscode-font-family);
+	font-size: 13px;
+	line-height: 1.45;
+}
+
+.kkcode-agent-console__input:focus {
+	outline: 1px solid var(--vscode-focusBorder);
+	outline-offset: -1px;
+}
+
+.kkcode-agent-console__composer-footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	margin-top: 7px;
+}
+
+.kkcode-agent-console__hint {
+	color: var(--vscode-descriptionForeground);
+	font-size: 11px;
+}

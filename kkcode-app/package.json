@@ -1,0 +1,63 @@
+{
+  "private": true,
+  "name": "kkcode-theia-spike",
+  "version": "0.0.0",
+  "description": "Spike: evaluate Eclipse Theia + Theia AI as the base for an agent-native dev tool",
+  "license": "MIT",
+  "theia": {
+    "target": "browser",
+    "frontend": {
+      "config": {
+        "applicationName": "KKcode (Theia Spike)",
+        "preferences": {
+          "files.enableTrash": false,
+          "security.workspace.trust.enabled": false
+        }
+      }
+    }
+  },
+  "dependencies": {
+    "@theia/ai-anthropic": "1.72.3",
+    "@theia/ai-chat": "1.72.3",
+    "@theia/ai-chat-ui": "1.72.3",
+    "@theia/ai-core": "1.72.3",
+    "@theia/ai-history": "1.72.3",
+    "@theia/ai-ide": "1.72.3",
+    "@theia/ai-mcp": "1.72.3",
+    "@theia/ai-ollama": "1.72.3",
+    "@theia/console": "1.72.3",
+    "@theia/core": "1.72.3",
+    "@theia/debug": "1.72.3",
+    "@theia/editor": "1.72.3",
+    "@theia/editor-preview": "1.72.3",
+    "@theia/file-search": "1.72.3",
+    "@theia/filesystem": "1.72.3",
+    "@theia/markers": "1.72.3",
+    "@theia/messages": "1.72.3",
+    "@theia/mini-browser": "^1.72.3",
+    "@theia/monaco": "1.72.3",
+    "@theia/navigator": "1.72.3",
+    "@theia/outline-view": "1.72.3",
+    "@theia/output": "^1.72.3",
+    "@theia/plugin-ext": "1.72.3",
+    "@theia/plugin-ext-vscode": "1.72.3",
+    "@theia/preferences": "1.72.3",
+    "@theia/preview": "^1.72.3",
+    "@theia/process": "1.72.3",
+    "@theia/search-in-workspace": "1.72.3",
+    "@theia/terminal": "1.72.3",
+    "@theia/userstorage": "1.72.3",
+    "@theia/variable-resolver": "1.72.3",
+    "@theia/vsx-registry": "^1.72.3",
+    "@theia/workspace": "1.72.3"
+  },
+  "devDependencies": {
+    "@theia/cli": "1.72.3"
+  },
+  "scripts": {
+    "clean": "theia clean",
+    "build": "theia build --mode development",
+    "start": "theia start ./demo-workspace --hostname 127.0.0.1 --port 3000",
+    "download:plugins": "theia download:plugins"
+  }
+}

@@ -1,0 +1,20 @@
+# Build artifacts (regenerable)
+**/target/
+**/node_modules/
+**/lib/
+**/src-gen/
+**/out/
+**/out-build/
+**/dist/
+**/.build/
+
+# Binaries
+*.exe
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+
+# Local-only config
+.claude/settings.local.json
